@@ -1,0 +1,6 @@
+discord.py>=2.3.2
+aiohttp>=3.9.5
+SQLAlchemy>=2.0.30
+asyncpg>=0.29.0
+python-dotenv>=1.0.1
+alembic>=1.13.1
